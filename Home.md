@@ -1,0 +1,1 @@
+This repository is a demonstration on how to set up publishing Playwright and code coverage reports from your GitHub Actions to your GitHub Pages site. [Our GitHub Pages site](https://fearlesssolutions.github.io/publish-playwright/) is a live demonstration of what the report dashboard could look like.
