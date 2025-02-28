@@ -218,25 +218,3 @@ jobs:
             echo "Deleted Playwright Data or Reports for $BRANCH_NAME from GitHub Pages" >> "$GITHUB_STEP_SUMMARY"
           fi
 ```
-
-## Update the GitHub Action for Building Pages
-
-Update the `.github/workflows/publish-github-pages.yml` file to add these workflows completing as a trigger.
-
-```yml
-name: GitHub Pages Build and Deploy
-
-on:
-  # trigger this workflow when e2e tests complete or when branch reports were deleted
-  workflow_run:
-    workflows:
-      - Playwright Tests
-      - Delete Playwright Report for Branch
-    types:
-      - completed
-  # allow manually triggering workflow
-  workflow_dispatch:
-
-jobs:
-  #... the rest of the job 
-```
