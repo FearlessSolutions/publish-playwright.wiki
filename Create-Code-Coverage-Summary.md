@@ -197,4 +197,4 @@ Create a custom CSS file for styling your reports. This may also be done as part
 
 The site is not configured to use the styling yet, that will be added in the next section. With our snippet and styling, our code coverage report summary looks like this.
 
-![CleanShot 2025-02-26 at 11 13 57](https://github.com/user-attachments/assets/e1deb8a0-287e-442a-9153-7e88efd5debb)
+![test coverage statistics for lines, statements, functions, and branches](https://github.com/user-attachments/assets/e1deb8a0-287e-442a-9153-7e88efd5debb)
