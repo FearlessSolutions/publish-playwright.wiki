@@ -39,9 +39,9 @@ Liquid::Template.register_filter(Jekyll::IconFilter)
 >
 >|                   Icon                   |  Status  |
 >|:---------------------------------------: | :------: |
->| ![CleanShot 2025-02-25 at 10 17 48](https://github.com/user-attachments/assets/625061c0-7e60-47d1-9c98-e0e264159cb7) | __pass__ |
->| ![CleanShot 2025-02-25 at 10 17 40](https://github.com/user-attachments/assets/e49ed9f3-0cd7-4748-80bb-debc812351e3) | __fail__ |
->| ![CleanShot 2025-02-25 at 10 17 59](https://github.com/user-attachments/assets/b75e3fb4-cec9-4cef-9978-b55526f92986) | __warn__ |
+>| ![green checkmark](https://github.com/user-attachments/assets/625061c0-7e60-47d1-9c98-e0e264159cb7) | __pass__ |
+>| ![red x](https://github.com/user-attachments/assets/e49ed9f3-0cd7-4748-80bb-debc812351e3) | __fail__ |
+>| ![yellow triangle with exclamation point](https://github.com/user-attachments/assets/b75e3fb4-cec9-4cef-9978-b55526f92986) | __warn__ |
 
 ## Create the Data Key List Filter
 
