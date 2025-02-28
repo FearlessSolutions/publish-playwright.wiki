@@ -1,4 +1,5 @@
 [[Home]]
+[[Additional Resources]]
 
 ## Instructions
 
@@ -29,5 +30,3 @@
 ##### Optional
 
 * [[Create GitHub Actions for Publishing Code Coverage Reports]]
-
-[[Resources]]
