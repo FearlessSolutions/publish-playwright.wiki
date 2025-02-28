@@ -69,12 +69,9 @@ Click the “Add branch ruleset” button
 
 ![CleanShot 2025-02-26 at 11 36 10 1](https://github.com/user-attachments/assets/bf16fd09-6b3f-40be-b309-bf316cf01206)
 
-Name the rule
-
-Click the “Disabled” button and then click “Active”
+Name the rule and click the “Disabled” button and then click “Active”
 
 ![CleanShot 2025-02-27 at 15 30 06](https://github.com/user-attachments/assets/d6781122-9d21-485d-8767-e43b47510626)
-
 
 Add your new GitHub Action as a bypass for the rule
 
