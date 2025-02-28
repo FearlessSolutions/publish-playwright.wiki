@@ -194,10 +194,13 @@ Open `index.markdown` and add the Playwright reports. This is an example of what
 
 ## Update Styling in Configurations
 
-Open `_config.yml` to add the following to the `defaults`, which will apply our `playwright.css` styling to the Playwright pages. Also add the `playwright-reports.markdown` to the `header_pages`.
+Open `_config.yml` to add the following to the `defaults`, which will apply our `playwright.css` styling to the Playwright pages. Also add the `playwright-reports.markdown` to the `header_pages`. Optionally, if you are link back to the run in your GitHub repository, add `github_url` with the link to your repository.
 
 ```yml
 #... previous configurations
+
+# add a link to your repository if you want to be able to link your run ids back to the action in the repo
+github_url: "https://github.com/FearlessSolutions/publish-playwright"
 
 # If you want to link only specific pages in your header, use this and add the path to the pages
 # in order as they should show up.
