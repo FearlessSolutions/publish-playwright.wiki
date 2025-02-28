@@ -42,34 +42,34 @@ Create directories `assets/css`. Create a custom CSS file for styling your pages
 
 >[!tip]
 >assets/css/site.css
-```css
-.post-content h2 {
-    margin-top: 3rem;
-}
-
-.post-content h3 {
-    margin-bottom: 0;
-}
-
-.branch-header {
-    margin-top: 2rem;
-    display: flex;
-    justify-content: space-between;
-    align-items: end;
-}
-
-.branch-header h3 {
-    margin: 0;
-}
-
-.main-reports h3 {
-    margin-top: 2.5rem;
-}
-
-.branch-reports {
-    margin-top: 3rem;
-}
-```
+>```css
+>.post-content h2 {
+>    margin-top: 3rem;
+>}
+>
+>.post-content h3 {
+>    margin-bottom: 0;
+>}
+>
+>.branch-header {
+>    margin-top: 2rem;
+>    display: flex;
+>    justify-content: space-between;
+>    align-items: end;
+>}
+>
+>.branch-header h3 {
+>    margin: 0;
+>}
+>
+>.main-reports h3 {
+>    margin-top: 2.5rem;
+>}
+>
+>.branch-reports {
+>    margin-top: 3rem;
+>}
+>```
 
 ## Add Styling to Configurations
 
