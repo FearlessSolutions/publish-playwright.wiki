@@ -6,6 +6,9 @@
 * [[Add Site Styling]]
 * [[Create Playwright Summary]]
 * [[Create Playwright Dashboards]]
+
+#### Optional
+
 * [[Create Code Coverage Summary]]
 * [[Create Code Coverage Dashboard]]
 
@@ -20,4 +23,7 @@
 
 #### Main
 * [[Create GitHub Actions for Publishing Playwright Reports]]
+
+##### Optional
+
 * [[Create GitHub Actions for Publishing Code Coverage Reports]]
