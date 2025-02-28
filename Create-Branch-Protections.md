@@ -4,8 +4,9 @@ Follow the [GitHub instructions](https://docs.github.com/apps/creating-github-ap
 
 It should have at least the following permissions:
 
-- Actions Access: Read-only
-![CleanShot 2025-02-27 at 14 55 05](https://github.com/user-attachments/assets/91be65bb-3566-4a23-a2f8-fc516939bcb6)
+* Actions Access: Read-only
+
+![CleanShot 2025-02-28 at 09 54 58](https://github.com/user-attachments/assets/286d6dc7-4949-4198-8647-6594533b83d2)
 
 * Contents Access: Read and write
 
