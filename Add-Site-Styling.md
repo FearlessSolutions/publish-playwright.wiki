@@ -40,34 +40,34 @@ Create `_includes/head.html` and add the following code to allow for custom css 
 
 Create directories `assets/css`. Create a custom CSS file for styling your pages and add it to the new directory. This is an example of what we are using.
 
->[!example]
+>[!tip]
 >assets/css/site.css
 ```css
 .post-content h2 {
-  margin-top: 3rem;
+    margin-top: 3rem;
 }
 
 .post-content h3 {
-  margin-bottom: 0;
+    margin-bottom: 0;
 }
 
 .branch-header {
-  margin-top: 2rem;
-  display: flex;
-  justify-content: space-between;
-  align-items: end;
+    margin-top: 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
 }
 
 .branch-header h3 {
-  margin: 0;
+    margin: 0;
 }
 
 .main-reports h3 {
-  margin-top: 2.5rem;
+    margin-top: 2.5rem;
 }
 
 .branch-reports {
-  margin-top: 3rem;
+    margin-top: 3rem;
 }
 ```
 
