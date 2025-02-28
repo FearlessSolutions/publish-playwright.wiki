@@ -292,4 +292,4 @@ Create a custom CSS file for styling your reports. This may also be done as part
 
 The site is not yet configured to use the styling yet, that will be added in the next section. With our snippet and styling, our Playwright report summary looks like this.
 
-![CleanShot 2025-02-25 at 10 38 12](https://github.com/user-attachments/assets/f1297d65-c4aa-4380-9080-c0e703ba858e)
+![test status icon and test statistics for pass, fail, skipped, and flaky](https://github.com/user-attachments/assets/f1297d65-c4aa-4380-9080-c0e703ba858e)
