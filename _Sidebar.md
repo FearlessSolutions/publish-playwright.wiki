@@ -1,3 +1,5 @@
+[[Home]]
+
 ## Instructions
 
 ### Jekyll Code
@@ -27,3 +29,5 @@
 ##### Optional
 
 * [[Create GitHub Actions for Publishing Code Coverage Reports]]
+
+[[Resources]]
