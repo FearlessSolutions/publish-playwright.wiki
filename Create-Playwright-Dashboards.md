@@ -192,7 +192,7 @@ Open `index.markdown` and add the Playwright reports. This is an example of what
 ></div>
 >```
 
-## Configure Styling
+## Update Styling in Configurations
 
 Open `_config.yml` to add the following to the `defaults`, which will apply our `playwright.css` styling to the Playwright pages. Also add the `playwright-reports.markdown` to the `header_pages`.
 
