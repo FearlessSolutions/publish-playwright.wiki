@@ -70,7 +70,7 @@ Open `index.markdown` and add the code coverage reports. This is an example of w
 ></div>
 >```
 
-## Configure Styling
+## Update Styling in Configurations
 
 Open `_config.yml` to add the following to the `defaults`, which will apply our `coverage.css` styling to the coverage pages. Also add the `coverage.markdown` to the `header_pages`.
 
