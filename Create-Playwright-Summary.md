@@ -156,8 +156,7 @@ Create a file `_includes/playwright-summary.html` to display the data from the j
 >	<div>There is currently no report for {{ include.branch }}</div>
 >{% endif %}
 >```
-
->[!tip]
+>
 >This snippet can be used within other pages or snippets using the `include` tag.
 >
 >```liquid
