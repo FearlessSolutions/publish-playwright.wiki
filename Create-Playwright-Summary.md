@@ -37,7 +37,7 @@ Add the following file structure. The automated scripts and GitHub Actions assum
 >
 >This JSON does not indicate the total number of tests and the overall results of the tests. 
 >
->The total number of tests can be calculated by adding `stats.expected` (passing tests), `stats.unexpected` (failing tests), and `stats.skipped` (tests that were skipped). The calculation does not need to include `stats.flaky`, because those tests overlap with `stats.expected` and `stats.unexpected`. If there are errors in the tests, the stats for `expected`, `unexpected`, `skipped`, and `flaky` will all be 0.
+>The total number of tests can be calculated by adding `stats.expected` (passing tests), `stats.unexpected` (failing tests), `stats.skipped` (tests that were skipped), and `stats.flaky` (tests that were flaky). If there are errors in the tests, the stats for `expected`, `unexpected`, `skipped`, and `flaky` will all be 0.
 >
 >The overall results of the tests can be determined by checking if `stats.unexpected` is greater than 0, because that means 1 or more tests failed, therefore the overall result is failed. If there are errors in `errors`, then the overall result is a warning. Otherwise, the overall result is passing.
 >
