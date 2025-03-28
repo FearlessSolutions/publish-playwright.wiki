@@ -6,10 +6,7 @@
 
 ### Jekyll Code
 * [[Set Up gh‐pages Branch]]
-* [[Create Filter Plugins]]
-* [[Add Site Styling]]
-* [[Create Playwright Summary]]
-* [[Create Playwright Dashboards]]
+* [[Set Up Jekyll Theme]]
 
 #### Optional
 
