@@ -23,6 +23,7 @@
 * [[Create GitHub Actions for Publishing to GitHub Pages]]
 
 #### Main
+* [[Create GitHub Actions for Pushing to gh-pages]]
 * [[Create GitHub Actions for Publishing Playwright Reports]]
 
 ##### Optional
