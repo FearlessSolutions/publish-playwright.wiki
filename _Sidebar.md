@@ -6,7 +6,7 @@
 
 ### Jekyll Code
 * [[Set Up gh‐pages Branch]]
-* [[Set Up Jekyll Theme]]
+* [[Set Up Jekyll Code]]
 
 #### Optional
 
