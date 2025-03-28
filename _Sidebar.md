@@ -8,11 +8,6 @@
 * [[Set Up gh‐pages Branch]]
 * [[Set Up Jekyll Code]]
 
-#### Optional
-
-* [[Create Code Coverage Summary]]
-* [[Create Code Coverage Dashboard]]
-
 ### GitHub Configuration
 * [[Configure GitHub Pages]]
 * [[Create Branch Protections]]
