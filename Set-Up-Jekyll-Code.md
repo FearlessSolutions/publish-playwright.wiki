@@ -1,3 +1,6 @@
+>[!important]
+>All of the files in this section should be created in the `gh-pages` branch.
+
 ## Install the `jekyll-report-dashboard` Theme
 
 Open the file `Gemfile` and add the `jekyll-report-dashboard` gem. This gem is a custom gem created specifically for use in this project. Using the gem removes the necessity to have a lot of copying and pasting in the instructions. If you do not want to use the theme, the files are all available in the [gem repository](https://github.com/FearlessSolutions/jekyll-report-dashboard).
