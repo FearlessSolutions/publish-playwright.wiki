@@ -31,13 +31,15 @@ rsync -aivP $(bundle info --path jekyll-report-dashboard)/ .
 
 ## Configure the `jekyll-report-dashboard` Theme
 
+Open the file `_config.yml` and add the following configurations.
+
 **theme**
 
-Open the file `_config.yml` comment out `theme: minima` or replace `minima` with `jekyll-report-dashboard`. 
+Comment out `theme: minima` and add `theme: jekyll-report-dashboard` or replace `minima` with `jekyll-report-dashboard`. 
 
 **coverage**
 
-Add configurations for coverage limits. You can copy the settings below or use your own values. The fields under `pass` should be the least coverage you want to see. The fields under `fail` should be the coverage level below which is a danger. These values are used by the coverage summary snippet to color code the reported coverage values. Values over `pass` will be green, values under `fail` will be red, and values between the two will be yellow.
+Add configurations for coverage limits. You can copy the settings below or use your own values. The fields under `pass` should match your test coverage requirements. The fields under `fail` should be the coverage level below which is completely unacceptable. These values are used by the coverage summary snippet to color code the reported coverage values. Values that are greater than or equal to `pass` will be green, values equal to or less than `fail` will be red, and values between the two will be yellow.
 
 **nav_pages**
 
@@ -96,7 +98,7 @@ bundle update
 If changes are reported to the `jekyll-report-dashboard` gem, then you can use the command from above to copy the changes into your current directory.
 
 >[!warning] 
->This command will **OVERWRITE** any of these files that have been changed locally in your project, if you are trying to keep local changes review the changes using git before merging the updates.
+>This command will **OVERWRITE** any of these files that have been changed locally in your project, if you are trying to keep local changes review the changes using git and copy over the local changes you want to keep before merging the updates.
 
 ```sh
 rsync -aivP $(bundle info --path jekyll-report-dashboard)/ .
