@@ -33,7 +33,7 @@ rsync -aivP $(bundle info --path jekyll-report-dashboard)/ .
 
 **theme**
 
-Open the file `_config.yml` comment out `theme: minima` or delete `minima`. Set the theme to `jekyll-report-dashboard`. 
+Open the file `_config.yml` comment out `theme: minima` or replace `minima` with `jekyll-report-dashboard`. 
 
 **coverage**
 
