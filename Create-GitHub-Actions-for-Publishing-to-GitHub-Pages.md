@@ -56,6 +56,4 @@ jobs:
 
 ## Commit New Code
 
-Commit the changes so far and push them to origin. If everything is set up correctly, it should start up the GitHub Pages Build and Deploy workflow automatically and deploy the site. Your site should look similar to this before adding more content.
-
-![CleanShot 2025-02-27 at 16 40 40](https://github.com/user-attachments/assets/75eccd9b-cfcf-4d07-b5eb-6f7222f5d0e0)
+Commit the changes so far and push them to origin. If everything is set up correctly, it should start up the GitHub Pages Build and Deploy workflow automatically and deploy the site.
