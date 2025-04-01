@@ -3,7 +3,7 @@
 
 # Create Composite Action for Creating a Release Note Post
 
-Create a directory `create-release-note-post` inside `.github/actions`. Create a file inside the new directory called `action.yml`.
+Create a file `.github/actions/create-release-note-post/action.yml`
 
 ```yml
 ```
