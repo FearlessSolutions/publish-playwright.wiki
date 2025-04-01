@@ -20,7 +20,5 @@
 #### Main
 * [[Create GitHub Actions for Pushing to gh-pages]]
 * [[Create GitHub Actions for Publishing Playwright Reports]]
-
-##### Optional
-
 * [[Create GitHub Actions for Publishing Code Coverage Reports]]
+* [[Create GitHub Actions for Publishing Release Notes]]
