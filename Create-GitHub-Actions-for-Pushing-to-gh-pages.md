@@ -73,8 +73,13 @@ jobs:
       - name: Push to GitHub Pages Branch
         run: |
           git add -A
-          git commit -am "${{ inputs.COMMIT_MSG }}"
-          git pull origin gh-pages --rebase -s recursive -X ours
-          git push
-          echo "New URL: https://fearlesssolutions.github.io/publish-playwright/${{ inputs.URL_PATH }}" >> "$GITHUB_STEP_SUMMARY"
+          if [[ -z $(git status --porcelain) ]]; then
+            # if there were not changes, do nothing
+            echo "Nothing to commit" >> "$GITHUB_STEP_SUMMARY"
+          else
+            git commit -am "${{ inputs.COMMIT_MSG }}"
+            git pull origin gh-pages --rebase -s recursive -X ours
+            git push
+            echo "New URL: [link to GitHub pages]/${{ inputs.URL_PATH }}" >> "$GITHUB_STEP_SUMMARY"
+          fi
 ```
