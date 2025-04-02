@@ -1,5 +1,5 @@
 >[!important]
->All of the files in this section should be created in the `gh-pages` branch.
+>All of these instructions should be completed in the `gh-pages` branch.
 
 ## Install the `jekyll-report-dashboard` Theme
 
