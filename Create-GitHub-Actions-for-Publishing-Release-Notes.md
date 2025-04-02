@@ -234,4 +234,4 @@ jobs:
 
 ***
 
-<h2 align="center">Congratulations, you are finished!<h2>
+<h3 align="center">Congratulations, you are finished!<h3>
