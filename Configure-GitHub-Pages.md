@@ -38,4 +38,4 @@ Click the “Save protection rules” button
 
 *** 
 
-<div align="right">Next: (OPTIONAL) [[Create Branch Protections]]</div>
+<h3 align="right">Next: [[Create Branch Protections]]</h3>
