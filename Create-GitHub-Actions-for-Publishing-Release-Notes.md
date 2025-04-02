@@ -1,7 +1,7 @@
 >[!important]
 >All of the files in this section should be created in the `main` branch.
 
-# Create Composite Action for Creating a Release Note Post
+# Create GitHub Actions Composite Action for Creating a Release Note Post
 
 Create the file `.github/actions/create-release-note-post/action.yml` that will get the release information from the GitHub API and then use that information to make a new release note post.
 
@@ -65,7 +65,7 @@ runs:
         EOF
 ```
 
-# Create Workflow for Creating a Release Note for a single Release
+# Create GitHub Actions Workflow for Publishing a Single Release Note
 
 Create the file `.github/workflows/release-notes.yml` that will be triggered on release or manually on a specified tag. It uses the `create-release-note-post` action from above to create the release note post for the current release or specified tag and uploads that artifact. Then it calls the `push-to-gh-pages` workflow and pushes that file to the `gh-pages` branch.
 
@@ -120,9 +120,9 @@ jobs:
     secrets: inherit # allow called workflow to use GitHub secrets
 ```
 
-# Create Workflow for Creating Release Notes for Multiple Releases
+# Create GitHub Actions Workflow for Publishing Multiple Release Notes
 
-Create the file `.github/workflows/process-multiple-releases.yml` that will retrieve a list of tags, create a release note post for each tag, and then push all of the notes to the `gh-pages` branch.
+Create the file `.github/workflows/process-multiple-releases.yml` that will retrieve a list of tags, create a release note post for each tag, and then push all of the notes to the `gh-pages` branch at once. The workflow input allows for paging through the list of tags by specifying `PER_PAGE`, which is the number of tags per query (max 100), and `PAGE`, which is the subset of tags to start with (`PER_PAGE` * `PAGE` = the initial index of the tag to start with).
 
 ```yml
 name: Publish Multiple Release Notes
