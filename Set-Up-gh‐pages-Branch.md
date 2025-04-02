@@ -66,3 +66,7 @@ github_username: thetif # OPTIONAL
 
 > [!note]
 >The `Gemfile` that is generated when you use the Jekyll bundler includes instructions about commenting out `gem jekyll` and uncommenting `gem "github-pages"`. This makes the process of deploying the site to GitHub Pages much simpler. However, you are restricted in the [plugins you can use](https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/about-github-pages-and-jekyll#plugins). This tutorial uses a custom plugin to generate pages. So leave `gem "github-pages"` commented out.
+
+*** 
+
+<div align="right">Next: [[Set Up Jekyll Code]]</div>
