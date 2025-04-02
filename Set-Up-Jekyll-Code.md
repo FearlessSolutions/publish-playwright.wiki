@@ -95,3 +95,5 @@ If changes are reported to the `jekyll-report-dashboard` gem, then you can use t
 ```sh
 rsync -aivP $(bundle info --path jekyll-report-dashboard)/ .
 ```
+
+<div align="right">Next: [[Set Up Jekyll Code]]</div>
