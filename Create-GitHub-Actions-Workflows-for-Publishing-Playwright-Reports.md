@@ -221,4 +221,4 @@ jobs:
 
 *** 
 
-<div align="right">Next: [[Create GitHub Actions Workflows for Publishing Code Coverage Reports]]</div>
+<h3 align="right">Next: [[Create GitHub Actions Workflows for Publishing Code Coverage Reports]]</h3>
