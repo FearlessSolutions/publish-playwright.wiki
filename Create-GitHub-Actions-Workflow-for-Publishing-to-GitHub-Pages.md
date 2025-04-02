@@ -60,3 +60,6 @@ Commit the changes so far and push them to origin. If everything is set up corre
 
 ![CleanShot 2025-04-02 at 10 46 21](https://github.com/user-attachments/assets/7bf87055-c11d-4f8e-9424-3f55156dea60)
 
+*** 
+
+<div align="right">Next: [[Create GitHub Actions Workflows for Publishing Playwright Reports]]</div>
