@@ -208,3 +208,7 @@ jobs:
         with:
           file-coverage-mode: all
 ```
+
+*** 
+
+<div align="right">Next: [[Create GitHub Actions for Publishing Release Notes]]</div>
