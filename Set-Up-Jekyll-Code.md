@@ -3,13 +3,12 @@
 
 ## Install the `jekyll-report-dashboard` Theme
 
-Open the file `Gemfile` and add the `jekyll-report-dashboard` gem. This gem is a custom gem created specifically for use in this project. Using the gem removes the necessity to have a lot of copying and pasting in the instructions. If you do not want to use the theme, the files are all available in the [gem repository](https://github.com/FearlessSolutions/jekyll-report-dashboard).
+Open the file `Gemfile`. Comment out the `minima` gem--the default theme for new jekyll projects. Add the `jekyll-report-dashboard` gem--a custom gem created specifically for use in this project. Using the gem removes the necessity of manually copying and pasting from the instructions. If you do not want to use the theme, the files are all available in the [gem repository](https://github.com/FearlessSolutions/jekyll-report-dashboard).
 
-```sh 
-
-``````Gemfile 
+```Gemfile 
 # additional Gemfile code
-
+# This is the default theme for new Jekyll sites. You may change this to anything you like.
+# gem "minima", "~> 2.5"
 gem "jekyll-report-dashboard"
 
 # additional Gemfile code
@@ -23,7 +22,7 @@ bundle install
 
 ## Copy the Files from `jekyll-report-dashboard` Theme
 
-Because this theme is relying on [tailwind css](https://tailwindcss.com/) the normal theme mechanics won’t work, so it is necessary to copy the files from where the gem gets installed locally. Run this command to copy the files from the theme directory to your current directory. 
+Because this theme is relying on [tailwind css](https://tailwindcss.com/) the normal theme mechanics won’t work, and it is necessary to copy the files from where the gem is installed locally. Run this command to copy the files from the theme directory to your current directory. 
 
 ```sh
 rsync -aivP $(bundle info --path jekyll-report-dashboard)/ .
@@ -37,23 +36,28 @@ Open the file `_config.yml` and add the following configurations.
 
 Comment out `theme: minima` and add `theme: jekyll-report-dashboard` or replace `minima` with `jekyll-report-dashboard`. 
 
-**coverage**
-
-Add configurations for coverage limits. You can copy the settings below or use your own values. The fields under `pass` should match your test coverage requirements. The fields under `fail` should be the coverage level below which is completely unacceptable. These values are used by the coverage summary snippet to color code the reported coverage values. Values that are greater than or equal to `pass` will be green, values equal to or less than `fail` will be red, and values between the two will be yellow.
-
 **nav_pages**
 
 Add the pages you want to see in the top nave to the `nav_pages` list. They will appear in the order listed below. The list below will add navigation buttons for "Coverage Report", “Playwright Reports”, and “Release Notes”.
+
+**coverage**
+
+Add configurations for coverage limits. You can copy the settings below or use your own values. The fields under `pass` should match your test coverage requirements. The fields under `fail` should be the coverage level below which is completely unacceptable. These values are used by the coverage summary snippet to color code the reported coverage values. Values that are greater than or equal to `pass` will be green, values equal to or less than `fail` will be red, and values between the two will be yellow.
 
 **defaults**
 
 Jekyll uses the `defaults` configuration to define default values for the application. The settings configuration below will use the layout `release-note` for all of the posts added to the `_posts/releases/` directory.
 
-```yml title=_config.yml
+```yml
 # additional configuration code 
 
 #theme: minima
 theme: jekyll-report-dashboard
+
+nav_pages:
+  - coverage.markdown
+  - playwright-reports.markdown
+  - releases.markdown
 
 coverage:
   pass:
@@ -66,11 +70,6 @@ coverage:
     functions: 65
     statements: 70
     branches: 60
-    
-nav_pages:
-  - coverage.markdown
-  - playwright-reports.markdown
-  - releases.markdown
 
 defaults:
   - scope:
