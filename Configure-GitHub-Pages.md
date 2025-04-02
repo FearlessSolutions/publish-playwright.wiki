@@ -34,3 +34,8 @@ Enter “gh-pages” in the Name pattern field and click the “Add rule” butt
 Click the “Save protection rules” button
 
 ![Click the Save protection rules button](https://github.com/user-attachments/assets/1c2c3a44-5903-4233-ae36-9826bb9b469c)
+
+
+*** 
+
+<div align="right">Next: (OPTIONAL) [[Create Branch Protections]]</div>
