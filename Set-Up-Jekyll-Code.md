@@ -77,8 +77,7 @@ defaults:
 
 Make any changes that you would like to your project, the default theme will produce a site that looks like this (once some data and posts are added).
 
-![CleanShot 2025-03-28 at 14 17 42](https://github.com/user-attachments/assets/a7780459-7d68-4ecb-b2c3-141486555f2b)
-
+![CleanShot 2025-04-02 at 09 57 37](https://github.com/user-attachments/assets/76ebfe69-584d-4641-8698-cbdf216cdcef)
 
 ## Updating the `jekyll-report-dashboard` Theme
 
