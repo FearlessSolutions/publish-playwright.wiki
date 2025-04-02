@@ -96,4 +96,6 @@ If changes are reported to the `jekyll-report-dashboard` gem, then you can use t
 rsync -aivP $(bundle info --path jekyll-report-dashboard)/ .
 ```
 
-<div align="right">Next: [[Set Up Jekyll Code]]</div>
+*** 
+
+<div align="right">Next: [[Configure GitHub Pages]]</div>
