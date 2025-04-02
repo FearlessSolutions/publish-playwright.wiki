@@ -29,7 +29,7 @@ export default defineConfig({
 });
 ```
 
-## Create a GitHub Actions Workflow for Playwright
+## Create a GitHub Actions Workflow for Publishing Reports
 
 Create the file `.github/workflows/playwright-report.yml` that will run the e2e tests, upload the artifacts for the `html` and `json` reports, then call the publish workflow.
 
