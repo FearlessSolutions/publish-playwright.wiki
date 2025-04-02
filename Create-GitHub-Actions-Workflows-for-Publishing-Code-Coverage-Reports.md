@@ -53,7 +53,7 @@ export default defineConfig({
 });
 ```
 
-## Create a GitHub Action for Code Coverage
+## Create a GitHub Actions Workflow for Code Coverage
 
 Create `.github/workflows/code-coverage-report.yml` that will run the tests with the coverage flag, upload the artifacts for the `html` and `json-summary` reports, then call the publish workflow.
 
@@ -135,7 +135,7 @@ jobs:
     secrets: inherit # allow called workflow to use GitHub secrets
 ```
 
-## OPTIONAL Create a GitHub Action for PR Code Coverage
+## OPTIONAL Create a GitHub Actions Workflow for PR Code Coverage
 
 Create `.github/workflows/pr-coverage-annotation.yml` that will run on PRs to `main`. For this setup, we are not reporting coverage for each branch. However, you can add the coverage report to the PR itself. This workflow also refers to the `main` coverage report to show whether the coverage is going up or down in the PR.
 
