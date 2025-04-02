@@ -211,4 +211,4 @@ jobs:
 
 *** 
 
-<div align="right">Next: [[Create GitHub Actions for Publishing Release Notes]]</div>
+<h3 align="right">Next: [[Create GitHub Actions for Publishing Release Notes]]</h3>
