@@ -1,7 +1,7 @@
 >[!important]
 >All of the files in this section should be created in the `gh-pages` branch.
 
-## Create a GitHub Action for Building Pages
+## Create a GitHub Actions Workflow for Building Pages
 
 In the `gh-pages` branch, create the file `.github/workflows/publish-github-pages.yml`. This will build the site and deploy it to the `github-pages` environment.
 
