@@ -3,5 +3,6 @@ This repository is a demonstration on how to set up publishing Playwright and co
 
 ![CleanShot 2025-04-02 at 10 03 35](https://github.com/user-attachments/assets/3c520cba-1349-451b-88ee-40bc0da4de39)
 
+***
 
-<div align="right">Start Here: [[Set Up gh‐pages Branch]]</div>
+<h3 align="center">Start Tutorial: [[Set Up gh‐pages Branch]]</h3>
