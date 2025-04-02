@@ -98,4 +98,4 @@ rsync -aivP $(bundle info --path jekyll-report-dashboard)/ .
 
 *** 
 
-<div align="right">Next: [[Configure GitHub Pages]]</div>
+<h3 align="right">Next: [[Configure GitHub Pages]]</h3>
