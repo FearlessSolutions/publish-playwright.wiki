@@ -1,7 +1,7 @@
 >[!important]
 >All of the files in this section should be created in the `main` branch.
 
-## Create a GitHub Action for Pushing to `gh-pages `
+## Create a GitHub Actions Workflow for Pushing to `gh-pages `
 
 Create the file `.github/workflows/push-to-gh-pages.yml` that will checkout `gh-pages`, download the artifacts to the deploy locations, pushes them to `gh-pages`, and displays the new url for the addition to the GitHub summary so it will display nicely. You must update the url to match your GitHub Pages url.
 
