@@ -9,7 +9,7 @@
 In a branch from main, open your test configurations. Set the `reporter` to use at least the `html` and `json-summary` reporters. Specify the sub-directory for the `html` report because we need all of those files contained separately from the other reports. Also, specify the `thresholds` that you want for your coverage. You can set whatever you want for your project, these are just what we are using at the moment.
 
 >[!note]
->The coverage thresholds set here should match your coverage values in the [`_config.yml` file on the `gh-pages` branch](https://github.com/FearlessSolutions/publish-playwright/wiki/Set-Up-Jekyll-Code#configure-the-jekyll-report-dashboard-theme).
+>The coverage thresholds set here should match your coverage values in the [`_config.yml`](https://github.com/FearlessSolutions/publish-playwright/wiki/Set-Up-Jekyll-Code#configure-the-jekyll-report-dashboard-theme) file on the `gh-pages` branch.
 
 ```ts
 import { configDefaults, defineConfig } from "vitest/config";
