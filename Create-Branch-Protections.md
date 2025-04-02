@@ -101,4 +101,4 @@ Click the “Create” button to save the ruleset
 
 *** 
 
-<div align="right">Next: [[Create GitHub Actions Workflow for Publishing to GitHub Pages]]</div>
+<h3 align="right">Next: [[Create GitHub Actions Workflow for Publishing to GitHub Pages]]</h3>
