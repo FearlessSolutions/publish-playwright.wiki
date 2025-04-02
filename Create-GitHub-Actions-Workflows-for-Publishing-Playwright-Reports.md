@@ -218,3 +218,7 @@ jobs:
             echo "Deleted Playwright Data or Reports for $BRANCH_NAME from GitHub Pages" >> "$GITHUB_STEP_SUMMARY"
           fi
 ```
+
+*** 
+
+<div align="right">Next: [[Create GitHub Actions Workflows for Publishing Code Coverage Reports]]</div>
