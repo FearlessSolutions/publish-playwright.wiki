@@ -69,4 +69,4 @@ github_username: thetif # OPTIONAL
 
 *** 
 
-<div align="right">Next: [[Set Up Jekyll Code]]</div>
+<h3 align="right">Next: [[Set Up Jekyll Code]]</h3>
