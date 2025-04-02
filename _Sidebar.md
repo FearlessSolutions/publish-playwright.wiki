@@ -15,10 +15,10 @@
 ### GitHub Actions
 
 #### In `gh-pages`
-* [[Create GitHub Actions for Publishing to GitHub Pages]]
+* [[Create GitHub Actions Workflow for Publishing to GitHub Pages]]
 
 #### In `main`
-* [[Create GitHub Actions for Pushing to gh-pages]]
-* [[Create GitHub Actions for Publishing Playwright Reports]]
-* [[Create GitHub Actions for Publishing Code Coverage Reports]]
+* [[Create GitHub Actions Workflow for Pushing to gh-pages]]
+* [[Create GitHub Actions Workflows for Publishing Playwright Reports]]
+* [[Create GitHub Actions Workflow for Publishing Code Coverage Reports]]
 * [[Create GitHub Actions for Publishing Release Notes]]
