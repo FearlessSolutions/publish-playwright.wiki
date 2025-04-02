@@ -231,3 +231,7 @@ jobs:
             echo "New URL: https://fearlesssolutions.github.io/publish-playwright/releases" >> "$GITHUB_STEP_SUMMARY"
           fi
 ```
+
+***
+
+Congratulations, you are finished!
