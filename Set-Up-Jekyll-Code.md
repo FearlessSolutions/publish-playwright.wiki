@@ -42,7 +42,7 @@ Add the pages you want to see in the top nave to the `nav_pages` list. They will
 
 **coverage**
 
-Add configurations for coverage limits. You can copy the settings below or use your own values. The fields under `pass` should match your test coverage requirements. The fields under `fail` should be the coverage level below which is completely unacceptable. These values are used by the coverage summary snippet to color code the reported coverage values. Values that are greater than or equal to `pass` will be green, values equal to or less than `fail` will be red, and values between the two will be yellow.
+Add configurations for coverage limits. The coverage limits should match the coverage limits in your test configuration. These will allow the system to color code the results based on their relation to the coverage limits. Values that are greater than or equal to the limit will be green, values that are within 10% of the limit will be yellow, and values under that will be red.
 
 **defaults**
 
@@ -60,16 +60,10 @@ nav_pages:
   - releases.markdown
 
 coverage:
-  pass:
-    lines: 90
-    functions: 85
-    statements: 90
-    branches: 80
-  fail:
-    lines: 70
-    functions: 65
-    statements: 70
-    branches: 60
+  lines: 90
+  functions: 90
+  statements: 90
+  branches: 90
 
 defaults:
   - scope:
