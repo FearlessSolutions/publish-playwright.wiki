@@ -8,7 +8,7 @@
 
 ### GitHub Configuration
 * [[Configure GitHub Pages]]
-* OPTIONAL: [[Create Branch Protections]]
+* [[Create Branch Protections]]
 
 ### GitHub Actions
 
