@@ -29,7 +29,7 @@ export default defineConfig({
 });
 ```
 
-## Create a GitHub Action for Playwright
+## Create a GitHub Actions Workflow for Playwright
 
 Create the file `.github/workflows/playwright-report.yml` that will run the e2e tests, upload the artifacts for the `html` and `json` reports, then call the publish workflow.
 
@@ -140,7 +140,7 @@ jobs:
     secrets: inherit # allow called workflow to use GitHub secrets
 ```
 
-## Create a GitHub Action for Removing Reports
+## Create a GitHub Actions Workflow for Removing Reports
 
 When a branch is deleted, we want to remove it’s reports from the site. Create the file `.github/workflows/playwright-report-cleanup.yml`, which triggers on a branch deletion and attempts to remove that branch’s folders from `_data/playwright-reports/branches/` and `/playwright-reports/branches`.
 
