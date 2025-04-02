@@ -62,4 +62,4 @@ Commit the changes so far and push them to origin. If everything is set up corre
 
 *** 
 
-<div align="right">Next: [[Create GitHub Actions Workflows for Publishing Playwright Reports]]</div>
+<h3 align="right">Next: [[Create GitHub Actions Workflows for Publishing Playwright Reports]]</h3>
