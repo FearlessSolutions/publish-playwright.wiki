@@ -3,7 +3,13 @@
 
 ## Create a GitHub Action for Pushing to `gh-pages `
 
-Create the file `.github/workflows/push-to-gh-pages.yml` that will checkout `gh-pages`, download the artifacts to the deploy locations, pushes them to `gh-pages`, and displays the new url for the addition to the GitHub summary so it will display nicely. You must update the url to match your GitHub Pages url.
+Create the file `.github/workflows/push-to-gh-pages.yml` that will checkout `gh-pages`, download `FILE_*_ARTIFACT_ID` to `FILE_*_DEPLOY_TO` location, commits the new files to `gh-pages` using the `COMMIT_MSG`, and displays the GitHub Pages url with the `URL_PATH` appended in the GitHub summary. 
+
+>[!warning]
+>You must update the url to match your GitHub Pages url.
+
+>[!note]
+>The workflow takes in two files that can be deployed to two locations, this allows us to push the json and html version of reports.
 
 ```yml
 # Adapted from https://dev.to/ysfaran/how-to-use-playwright-with-github-actions-and-github-pages-4gdl
