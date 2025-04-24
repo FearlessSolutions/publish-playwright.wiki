@@ -3,6 +3,10 @@
 
 ## Configure Playwright
 
+
+>[!note]
+>If you want to include traces in your Playwright report, you cannot have `*.js` in the `exclude` section of `_config.yml` in `gh_pages`.
+
 Open your Playwright configurations. Set the `report` to use at least the `html` and `json` reporters. Specify the output files because we will need to access them in the GitHub Actions.
 
 ```typescript
