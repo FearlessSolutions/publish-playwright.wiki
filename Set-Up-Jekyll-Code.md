@@ -30,6 +30,9 @@ rsync -aivP $(bundle info --path jekyll-report-dashboard)/ .
 
 ## Configure the `jekyll-report-dashboard` Theme
 
+>[!note]
+>If you want to include traces in your Playwright report, you cannot have `*.js` in the `exclude` section of `_config.yml`.
+
 Open the file `_config.yml` and add the following configurations.
 
 **theme**
