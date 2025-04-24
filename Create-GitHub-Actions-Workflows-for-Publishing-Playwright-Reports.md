@@ -31,8 +31,11 @@ export default defineConfig({
       ],
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
   use: {
-    /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
-    trace: "on-first-retry",
+    /* Base URL to use in actions like `await page.goto('/')`. */
+    // baseURL: 'http://127.0.0.1:3000',
+
+    /* Collect trace for test failures. See https://playwright.dev/docs/trace-viewer */
+    trace: "retain-on-failure",
     /* Save the videos for test failures. See https://playwright.dev/docs/videos */
     video: "retain-on-failure",
   },
