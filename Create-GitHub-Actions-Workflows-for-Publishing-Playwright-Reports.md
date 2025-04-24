@@ -25,6 +25,13 @@ export default defineConfig({
     : [
         ["list"], // use whatever reports you like locally
       ],
+  /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
+  use: {
+    /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
+    trace: "on-first-retry",
+    /* Save the videos for test failures. See https://playwright.dev/docs/videos */
+    video: "retain-on-failure",
+  },
 	// ... other configs
 });
 ```
