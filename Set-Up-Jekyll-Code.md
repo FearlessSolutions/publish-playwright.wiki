@@ -1,6 +1,24 @@
 >[!important]
 >All of these instructions should be completed in the `gh-pages` branch.
 
+## Create the Directory Structure
+
+```
+|-  _data
+    |-  coverage
+    |-  playwright-reports
+        |-  branches
+            |-  .gitkeep
+|-  coverage
+|-  playwright-reports
+    |-  branches
+        |-  .gitkeep
+    |-  main
+        |-  .gitkeep
+```
+
+The .gitkeep files can be empty files, they are needed to make sure that those files are always in git even if there is no reports inside them.
+
 ## Install the `jekyll-report-dashboard` Theme
 
 Open the file `Gemfile`. Comment out the `minima` gem--the default theme for new jekyll projects. Add the `jekyll-report-dashboard` gem--a custom gem created specifically for use in this project. Using the gem removes the necessity of manually copying and pasting from the instructions. If you do not want to use the theme, the files are all available in the [gem repository](https://github.com/FearlessSolutions/jekyll-report-dashboard).
