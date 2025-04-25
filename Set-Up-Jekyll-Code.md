@@ -17,7 +17,7 @@
         |-  .gitkeep
 ```
 
-The .gitkeep files can be empty files, they are needed to make sure that those files are always in git even if there is no reports inside them.
+The `.gitkeep` files can be empty files, they are needed to make sure that those files are always in git even if there is no reports inside them.
 
 ## Install the `jekyll-report-dashboard` Theme
 
